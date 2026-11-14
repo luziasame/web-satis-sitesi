@@ -28,14 +28,12 @@ header {
     border-bottom: 1px solid var(--kenarlik);
 }
 
-
 .logo a h1 {
     color: var(--altin-sarisi);
     font-size: 2rem;
     letter-spacing: 3px;
     text-decoration: none;
 }
-
 
 .logo a {
     text-decoration: none;
@@ -121,4 +119,179 @@ footer {
     color: #888888;
     font-size: 0.85rem;
     margin-top: 25px;
+}
+
+.sayfa-basligi {
+    text-align: center;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+    font-size: 2rem;
+    color: var(--altin-sarisi)
+
+}
+
+.kategori-bolum {
+    background-color: transparent; 
+    border: none;
+    padding: 0;
+    margin-bottom: 50px;
+}
+
+.kategori-bolum h3 {
+    color: var(--altin-sarisi);
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    border-bottom: 2px solid var(--altin-sarisi);
+    padding-bottom: 8px;
+    display: inline-block;
+}
+
+
+.urun-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px; 
+}
+
+.urun-kart {
+    background-color: var(--koyu-gri);
+    border: 1px solid var(--kenarlik);
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.urun-kart:hover {
+    transform: translateY(-5px);
+    border-color: var(--altin-sarisi);
+}
+
+.urun-kart img {
+    width: 100%;     
+    height: 250px;         
+    object-fit: cover;  
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.urun-kart h4 {
+    color: var(--altin-sarisi);
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+}
+
+.urun-kart .fiyat {
+    color: var(--hafif-sari);
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.btn-detay {
+    display: inline-block;
+    background-color: var(--altin-sarisi);
+    color: #000000;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btn-detay:hover {
+    background-color: #f4e899;
+}
+
+
+.detay {
+    display: flex;
+    gap: 40px;
+    background-color: #474747b6;
+    border: 1px solid var(--kenarlik);
+    border-radius: 12px;
+    padding: 30px;
+    margin-top: 20px;
+}
+
+.detay-gorsel {
+    flex: 1;
+}
+
+.detay-gorsel img {
+    width: 100%;
+    max-height: 500px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid var(--kenarlik);
+}
+
+.detay-bilgi {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.detay-bilgi h2 {
+    color: var(--altin-sarisi);
+    font-size: 2rem;
+}
+
+.detay-fiyat {
+    color: #787b8b;
+    font-size: 2.5rem;
+    font-weight: bold;
+    align-self: flex-end;  
+    margin-top: auto;    
+    margin-bottom: -5px;    
+}
+
+.detay-aciklama {
+    color: #bcc5cc;
+    line-height: 1.6;
+    font-size: 1.5rem;
+}
+
+.beden-secimi {
+    display: flex;
+    gap: 12px;
+    margin: 10px 0;
+}
+
+.beden-secimi label {
+    color: #bcc5cc;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.beden-secimi select {
+    background-color:#e0f8fc;
+    color: #000000;
+    border:none;
+    font-size: 1.2rem;
+    padding: 8px 6px;
+    border-radius: 10px;    
+    cursor: pointer;
+    align-self: flex-start;
+}
+
+.btn-sepet {
+    background-color: #e0f8fc;
+    color: #000000;
+    border: none;
+    padding: 14px 28px;
+    font-size: 1.75rem;
+    border-radius: 30px;  
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+}
+
+.btn-sepet:hover {
+    background-color: #57afbe;
+    color: #ffffff;
 }
