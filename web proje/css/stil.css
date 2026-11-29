@@ -121,6 +121,8 @@ footer {
     margin-top: 25px;
 }
 
+/*urunler*/
+
 .sayfa-basligi {
     text-align: center;
     margin-bottom: 30px;
@@ -145,7 +147,6 @@ footer {
     padding-bottom: 8px;
     display: inline-block;
 }
-
 
 .urun-grid {
     display: grid;
@@ -206,6 +207,7 @@ footer {
     background-color: #f4e899;
 }
 
+/*urun detay*/
 
 .detay {
     display: flex;
@@ -292,6 +294,219 @@ footer {
 }
 
 .btn-sepet:hover {
+    background-color: #57afbe;
+    color: #ffffff;
+}
+
+
+/*sepet*/
+
+
+.sayfa-baslik {
+    color: #19c8df;
+    font-size: 2rem;
+    margin-bottom: 25px;
+}
+
+
+.sepet-kapsayici {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+
+#urunler-liste {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background-color: #474747b6;  
+    border: 1px solid var(--kenarlik);
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.sepet-urun {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background-color: transparent; 
+    border: none;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sepet-urun:last-child {
+    border-bottom: none;
+}
+
+.sepet-urun img {
+    width: 85px;
+    height: 105px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid var(--kenarlik);
+}
+
+.sepet-urun-bilgi {
+    flex: 1;
+}
+
+.sepet-urun-bilgi h3 {
+    color: #000000;
+    font-size: 1.3rem;
+    margin-bottom: 5px;
+}
+
+.sepet-beden {
+    color: #bcc5cc;
+    font-size: 0.95rem;
+    margin-bottom: 5px;
+}
+
+.sepet-birim-fiyat {
+    color: var(--hafif-sari);
+    font-weight: bold;
+    font-size: 1.15rem;
+}
+
+.sepet-adet {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-adet {
+    width: 32px;
+    height: 32px;
+    background-color: #0d0d0d;
+    color: var(--altin-sarisi);
+    border: 1px solid var(--altin-sarisi);
+    border-radius: 6px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-adet:hover {
+    background-color: var(--altin-sarisi);
+    color: #000000;
+}
+
+.adet-sayi {
+    color: #ffffff;
+    font-weight: bold;
+    min-width: 20px;
+    text-align: center;
+}
+
+.btn-sil {
+    background-color: transparent;
+    color: #ff6b6b;
+    border: 1px solid #ff6b6b;
+    padding: 6px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+}
+
+.btn-sil:hover {
+    background-color: #ff6b6b;
+    color: #000000;
+}
+
+#siparis-ozet {
+    flex: 1;
+    background-color: #474747b6;
+    border: 1px solid var(--kenarlik);
+    border-radius: 12px;
+    padding: 25px;
+}
+
+#siparis-ozet h3 {
+    color: #27abaf;
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+}
+
+.ozet-satir {
+    display: flex;
+    justify-content: space-between;
+    color: #cccccc;
+    margin-bottom: 12px;
+    font-size: 1rem;
+}
+
+.ozet-cizgi {
+    border: none;
+    border-top: 1px solid var(--kenarlik);
+    margin: 15px 0;
+}
+
+.toplam-satir {
+    color: #19cc78;
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+#siparis-formu {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#siparis-formu h4 {
+    color: #19c8df;
+    margin-bottom: 5px;
+}
+
+.form-grup {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.form-grup label {
+    color: #cccccc;
+    font-size: 0.9rem;
+}
+
+.form-grup input,
+.form-grup textarea {
+    background-color: #000000;
+    color: #ffffff;
+    border: 1px solid var(--kenarlik);
+    border-radius: 6px;
+    padding: 10px;
+    font-size: 0.95rem;
+    font-family: inherit;
+}
+
+.form-grup input:focus,
+.form-grup textarea:focus {
+    outline: none;
+    border-color: var(--altin-sarisi);
+}
+
+.btn-siparis {
+    background-color: #e0f8fc;
+    color: #000000;
+    border: none;
+    padding: 14px;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-siparis:hover {
     background-color: #57afbe;
     color: #ffffff;
 }
