@@ -22,3 +22,5 @@ BLM2537 Ağ Tabanlı Programlama - web satis sitesi projesi
 2. Proje klasörünü **Visual Studio Code** ile açın.
 3. VS Code üzerindeki **Live Server** eklentisini kullanarak `index.html` dosyasını sağ tıklayıp **"Open with Live Server"** seçeneğiyle tarayıcıda başlatın.
 4. Alternatif olarak, `index.html` dosyasına çift tıklayarak doğrudan herhangi bir web tarayıcısında açabilirsiniz.
+
+Drive linki = https://drive.google.com/drive/folders/1u-Y-uTLXdu_VUYIEdKAmzILXFilo6_0b
