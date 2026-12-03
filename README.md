@@ -24,3 +24,12 @@ BLM2537 Ağ Tabanlı Programlama - web satis sitesi projesi
 4. Alternatif olarak, `index.html` dosyasına çift tıklayarak doğrudan herhangi bir web tarayıcısında açabilirsiniz.
 
 Drive linki = https://drive.google.com/drive/folders/1u-Y-uTLXdu_VUYIEdKAmzILXFilo6_0b
+
+1-2 haftalar  1.11.2026
+index.html iskelet yapısı kuruldu css ile dizaynı yapıldı 
+3. hafta  8.11.2026
+urunler.html iskelet yapısı yazıldı css ile sayfa düzeni oluşturuldu 
+4. hafta  14.11.2026
+her ürünün ürün detay sayfasının html iskeleti kurulup css ile sayfa düzeni oluşturuldu. 
+5. hafta  29.11.2026
+sepet sayfası html iskeleti kodlandı css yapıldı 
