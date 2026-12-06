@@ -32,4 +32,6 @@ Drive linki = https://drive.google.com/drive/folders/1u-Y-uTLXdu_VUYIEdKAmzILXFi
 - 4. hafta  14.11.2026
 - her ürünün ürün detay sayfasının html iskeleti kurulup css ile sayfa düzeni oluşturuldu. 
 - 5. hafta  29.11.2026
-- sepet sayfası html iskeleti kodlandı css yapıldı 
+- sepet sayfası html iskeleti kodlandı css yapıldı
+- 6. hafta
+- mobil uyumluluk yapıldı
