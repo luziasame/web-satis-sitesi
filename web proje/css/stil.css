@@ -510,3 +510,151 @@ footer {
     background-color: #57afbe;
     color: #ffffff;
 }
+
+/*TABLET EKRANLAR (uyum) */
+@media (max-width: 900px) {
+    header {
+        padding: 0 3%;
+        height: 75px;
+    }
+
+    .logo h1 {
+        font-size: 1.5rem;
+    }
+
+    .logo-png img {
+        width: 90px;
+        height: 90px;
+        transform: scale(1.35);
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+}
+
+/*TELEFON EKRANLARI (uyum) */
+@media (max-width: 600px) {
+    header {
+        height: 65px;
+        padding: 0 15px;
+    }
+
+    .logo h1 {
+        font-size: 1.25rem;
+    }
+
+    .logo-png img {
+        width: 70px;
+        height: 70px;
+        transform: scale(1.15);
+    }
+
+    nav ul {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 0.9rem;
+    }
+}
+
+/* 1. TABLET EKRANLAR (ürün detay - ürün kartlar) */
+@media (max-width: 900px) {
+    .detay {
+        flex-direction: column;
+        gap: 25px;
+        padding: 20px;
+    }
+
+    .detay-gorsel img {
+        max-height: 420px;
+        object-fit: contain; 
+    }
+
+    .detay-fiyat {
+        margin-top: 15px;
+    }
+}
+
+/* 2. TELEFON EKRANLARI (ürün detay - ürün kartlar) */
+@media (max-width: 600px) {
+    .detay {
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .detay-bilgi h2 {
+        font-size: 1.6rem;
+    }
+
+    .detay-aciklama {
+        font-size: 1.1rem;
+    }
+
+    .detay-fiyat {
+        font-size: 2rem;
+    }
+
+    .btn-sepet {
+        width: 100%;
+        font-size: 1.3rem;
+        padding: 14px;
+        text-align: center;
+    }
+
+    .urun-kartlari,
+    .vitrin {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .urun-karti {
+        width: 100%;
+    }
+}
+
+/* 1. TABLET EKRANLAR (sepet sayfası) */
+@media (max-width: 900px) {
+    .sepet-kapsayici {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    #urunler-liste,
+    #siparis-ozet {
+        width: 100%;
+    }
+}
+
+/* 2. TELEFON EKRANLARI (sepet sayfası) */
+@media (max-width: 600px) {
+    .sayfa-baslik {
+        font-size: 1.6rem;
+        margin-bottom: 18px;
+    }
+
+    .sepet-urun {
+        flex-wrap: wrap;   
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .sepet-urun img {
+        width: 75px;
+        height: 95px;
+    }
+
+    .sepet-urun-bilgi {
+        min-width: 150px;
+    }
+
+    .sepet-adet {
+        margin-left: auto;
+    }
+
+    #siparis-ozet {
+        padding: 20px 15px;
+    }
+
+}
