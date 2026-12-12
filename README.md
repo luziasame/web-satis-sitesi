@@ -35,3 +35,5 @@ Drive linki = https://drive.google.com/drive/folders/1u-Y-uTLXdu_VUYIEdKAmzILXFi
 - sepet sayfası html iskeleti kodlandı css yapıldı
 - 6. hafta
 - mobil uyumluluk yapıldı
+- 7. hafta
+- Javascript ile ürün kartları oluşturup html sayfalarına dinamik olarak eklenip listelendi. 
